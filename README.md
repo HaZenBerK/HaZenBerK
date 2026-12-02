@@ -1,146 +1,220 @@
 <div align="center">
 
-# HaZenBerK
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:183C24,100:0D1117&height=180&section=header&text=HaZenBerK&fontSize=58&fontColor=D5E8D4&animation=fadeIn&fontAlignY=43&desc=Precision%20is%20not%20optional.&descSize=15&descAlignY=72" width="100%" />
 
-### Full-Stack Developer | Independent Product Developer
+`FULL-STACK DEVELOPMENT` · `INDEPENDENT PROJECTS`
 
-**Software Engineering • Mobile Development • DevOps**
-
-![Location](https://img.shields.io/badge/Location-Kazakhstan-0077B5?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-Full%20Stack-238636?style=flat-square)
-![Project](https://img.shields.io/badge/Project-Active%20Development-2088FF?style=flat-square)
+Kazakhstan
 
 </div>
 
 ---
 
-## About Me
+## Behind the name.
 
-Independent developer focused on building mobile
-applications, client-server systems and automated
-software delivery infrastructure.
+I'm HaZenBerK, an independent developer from Kazakhstan.
 
-I work on product architecture, frontend interfaces,
-backend integration, server administration, software
-testing and release management.
+I build applications, work with server infrastructure,
+automate development processes and turn ideas into
+working software.
 
-My current flagship project is PEREKLUCHIS — an
-educational and entertainment mobile application
-with server-side functionality and automated
-Android releases.
+I'm interested in how systems work, how they fail,
+and how they can be made better.
 
----
+Currently, most of my attention is focused on one project.
 
-## Technology Stack
-
-### Frontend Development
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Backend & Integrations
-
-![API](https://img.shields.io/badge/API-009688?style=for-the-badge)
-![Telegram Bot API](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
-
-### DevOps & Version Control
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-238636?style=for-the-badge)
-
-### Server Infrastructure
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![SSH](https://img.shields.io/badge/SSH-333333?style=for-the-badge)
-![VDS](https://img.shields.io/badge/VDS-00599C?style=for-the-badge)
-
-### Mobile Development
-
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
-![APK](https://img.shields.io/badge/APK_Builds-34A853?style=for-the-badge)
-
----
-
-## Featured Project — PEREKLUCHIS
-
-An independently developed educational and
-entertainment mobile platform.
-
-### Project capabilities
-
-- Mobile application development.
-- Interactive educational and entertainment content.
-- Client-server architecture.
-- Server-side user access management.
-- Android APK distribution.
-- Automated application builds through GitHub.
-- Telegram-based server administration.
-- Automated release management.
-- Continuous testing and product improvement.
-
-### Engineering workflow
-
-Product Planning
-→ Development
-→ Testing
-→ Automated Build
-→ Release
-→ Monitoring
-
-[Android Repository](https://github.com/HaZenBerK/perekluchis-android)
-
----
-
-## Practical Engineering Competencies
-
-| Domain | Practical Application |
-|---|---|
-| Frontend | Application interface and client-side logic |
-| Backend | Server-side functionality and integrations |
-| API | Client-server communication |
-| Git | Version control and release management |
-| GitHub | Repository and development management |
-| GitHub Actions | Automated Android builds |
-| CI/CD | Build and release automation |
-| VDS | Application server infrastructure |
-| SSH | Remote server administration |
-| Telegram Bot API | Administrative tools and release management |
-| Android | APK packaging and distribution |
-| QA | Functional testing and defect analysis |
-
----
-
-## Current Focus
-
-- Full-stack application development.
-- Mobile software engineering.
-- Backend architecture.
-- DevOps and deployment automation.
-- Application security and reliability.
-- Software quality assurance.
+**ПЕРЕКЛЮЧИСЬ.**
 
 ---
 
 <div align="center">
 
-**Design. Develop. Deploy. Improve.**
+# П Е Р Е К Л Ю Ч И С Ь
+
+### Your time. Your mind. Your choice.
+
+*Твой телефон может быть чем-то большим.*
+
+![Android](https://img.shields.io/badge/ANDROID-APK-254D32?style=flat-square&logo=android&logoColor=white)
+![Status](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-254D32?style=flat-square)
 
 </div>
 
-<!--
-**HaZenBerK/HaZenBerK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Зачем я создаю этот продукт?
 
-Here are some ideas to get you started:
+Мы привыкли открывать телефон, чтобы отвлечься
+на несколько минут. Иногда эти минуты превращаются
+в часы.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Я решил создать альтернативу.
+
+«Переключись» — мобильное приложение, в котором
+можно провести свободное время с пользой,
+узнать что-то новое, проверить свои знания,
+поиграть и развить навыки.
+
+Не очередная бесконечная лента.
+Не приложение, которое требует твоего внимания
+каждую минуту.
+
+Просто возможность переключиться.
+
+### Что внутри
+
+| Направление | Возможности |
+|:---|:---|
+| Интеллект | Викторины и проверка знаний |
+| Образование | Интерактивные курсы и новые навыки |
+| Развлечения | Кино, сериалы, аниме и игры |
+| Соревнования | Онлайн-взаимодействие |
+| Прогресс | Личные достижения |
+| Свобода | Доступ к офлайн-контенту |
+
+Приложение создаётся для школьников старших классов,
+студентов и взрослых людей, которым интересно
+развиваться, отдыхать и открывать новое.
+
+Возраст не определяет способность учиться.
+
+### Development status
+
+- [x] Основная архитектура приложения
+- [x] Клиентская часть
+- [x] Серверная инфраструктура
+- [x] Android-интеграция через Capacitor
+- [x] Сборка APK через GitHub
+- [x] Интеграция Telegram-бота с сервером
+- [x] Автоматизация выпуска новых версий
+- [ ] Расширенное пользовательское тестирование
+- [ ] Публикация в Google Play
+- [ ] Публикация в App Store
+
+---
+
+## What's under the hood.
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,express,postgres,sqlite&theme=dark&perline=8" />
+
+<img src="https://skillicons.dev/icons?i=androidstudio,gradle,linux,ubuntu,docker,nginx,git,github,githubactions&theme=dark&perline=9" />
+
+</div>
+
+Я использую технологии не изолированно,
+а как части единой программной системы.
+
+### Client-side
+
+`JavaScript` `TypeScript` `HTML5` `CSS3`
+
+Логика приложения, пользовательский интерфейс,
+интерактивные компоненты, управление состоянием,
+адаптивность и анимации.
+
+### Server-side
+
+`Node.js` `Express` `REST API` `WebSocket`
+
+Серверная логика, взаимодействие клиента с сервером,
+управление доступами и обмен данными.
+
+### Data layer
+
+`PostgreSQL` `SQLite`
+
+Хранение и обработка данных приложения.
+
+### Mobile engineering
+
+`Capacitor` `Android` `Gradle` `APK`
+
+Интеграция веб-приложения с Android,
+конфигурация мобильной сборки и выпуск APK.
+
+### Infrastructure
+
+`VDS` `Linux` `Ubuntu` `Docker` `Nginx` `SSH`
+
+Серверная среда, управление сервисами,
+сетевое взаимодействие и удалённое администрирование.
+
+### Automation
+
+`Git` `GitHub` `GitHub Actions` `CI/CD`
+
+Контроль версий, автоматизация сборок,
+управление релизами и доставка обновлений.
+
+### Integrations
+
+`Telegram Bot API`
+
+Удалённое управление инфраструктурой
+и запуск процессов выпуска новых версий.
+
+---
+
+## How it works.
+
+```mermaid
+flowchart TD
+    A["PEREKLUCHIS · Android"] <--> B["Backend / API"]
+    B <--> C["Database"]
+    B <--> D["Telegram Control"]
+    D --> E["GitHub Actions"]
+    F["Source Code"] --> E
+    E --> G["APK Release"]
+
+    classDef system fill:#183C24,stroke:#56865C,color:#D5E8D4
+    class A,B,C,D,E,F,G system
+```
+
+### From code to release.
+
+```text
+01  Development
+02  Testing
+03  Version control
+04  Automated build
+05  APK release
+06  Monitoring
+07  Improvement
+```
+
+Выпуск Android-сборок автоматизирован через GitHub.
+
+Управление процессом выпуска новых версий
+интегрировано в Telegram-бота.
+
+Это позволяет контролировать развитие продукта
+и его инфраструктуру без постоянного ручного
+выполнения одних и тех же операций.
+
+---
+
+## A few things I believe in.
+
+- Работающая система важнее красивых обещаний.
+- Автоматизация должна экономить время.
+- Ошибки нужно анализировать, а не игнорировать.
+- Сложная архитектура не всегда означает хорошую.
+- Продукт должен приносить пользу человеку.
+
+---
+
+## Find me.
+
+[![GitHub](https://img.shields.io/badge/GitHub-HaZenBerK-183C24?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HaZenBerK)
+
+---
+
+<div align="center">
+
+**No noise. Just results.**
+
+<sub>HaZenBerK — Independent development</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:183C24,100:0D1117&height=8&section=footer" width="100%" />
+
+</div>
